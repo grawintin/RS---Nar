@@ -1,0 +1,15 @@
+# Зависимости и сборка
+app/node_modules/
+app/dist/
+
+# Архивы и рабочие материалы (в репозиторий не входят)
+backups/
+PROGRESS.md
+backup.py
+*.zip
+*.bak
+*.orig
+
+# Системное
+.DS_Store
+Thumbs.db
