@@ -1,0 +1,192 @@
+html,body,#root{background:#0c1626;height:100%;margin:0;overflow:hidden}canvas{touch-action:none;display:block}
+html,body,#root{background:#0c1626;height:100%;margin:0;overflow:hidden}canvas{touch-action:none;display:block}:root{--nv-gold:#ffc57a;--nv-gold-soft:#ffc57a33;--nv-line:#ffdcaa29;--nv-ink:#e9eef9;--nv-dim:#e9eef9a8;--nv-glass:#0a101e9e}.nv-panel{z-index:6;box-sizing:border-box;color:var(--nv-ink);-webkit-font-smoothing:antialiased;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;position:fixed}.nv-panel button{font-family:inherit}.nv-sale{background:var(--nv-glass);border:1px solid var(--nv-line);color:var(--nv-ink);letter-spacing:.2px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;touch-action:manipulation;border-radius:999px;align-items:center;gap:8px;padding:11px 16px;font-size:14.5px;font-weight:600;transition:background .15s,border-color .15s,color .15s;display:flex;top:14px;left:50%;transform:translate(-50%);box-shadow:0 10px 30px #00000047}.nv-sale.on{background:var(--nv-gold-soft);color:#ffe3bd;border-color:#ffc57a80}.nv-sale-dot{background:var(--nv-gold);border-radius:50%;width:9px;height:9px;box-shadow:0 0 10px #ffc57acc}.nv-sale-n{opacity:.75;font-size:13px;font-weight:500}.nv-list{background:var(--nv-glass);border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:18px;flex-direction:column;width:min(340px,100vw - 20px);max-height:70vh;display:flex;top:62px;left:50%;overflow:hidden;transform:translate(-50%);box-shadow:0 12px 40px #00000047}.nv-listhead{width:100%;color:var(--nv-ink);letter-spacing:.2px;align-items:center;gap:8px;padding:12px 16px 6px;font-size:14px;font-weight:600;display:flex}.nv-listhead .nv-count{color:var(--nv-dim);font-size:13px;font-weight:500}.nv-tabs{gap:6px;padding:0 12px 10px;display:flex}.nv-tab{color:var(--nv-dim);cursor:pointer;white-space:nowrap;background:#ffffff0d;border:1px solid #0000;border-radius:10px;flex:1;padding:9px 4px;font-size:13px}.nv-tab.on{background:var(--nv-gold-soft);color:#ffe3bd;border-color:#ffc57a73}.nv-tabc{opacity:.75;font-size:12px}.nv-items{-webkit-overflow-scrolling:touch;max-height:52vh;margin:0;padding:0 8px 10px;list-style:none;overflow:auto}.nv-item{width:100%;color:var(--nv-ink);cursor:pointer;text-align:left;background:0 0;border:1px solid #0000;border-radius:12px;align-items:center;gap:10px;padding:11px 12px;font-size:15px;display:flex}.nv-item:hover,.nv-item.hov{background:#ffc57a1a}.nv-item.sel{background:#ffc57a2e;border-color:#ffc57a80}.nv-item-num{min-width:42px;font-weight:600}.nv-item-sub{color:var(--nv-dim);font-size:12.5px}.nv-dot{border-radius:50%;flex:none;width:9px;height:9px;margin-left:auto}.nv-dot.on{background:var(--nv-gold);box-shadow:0 0 10px #ffc57acc}.nv-dot.off{background:#fff3}.nv-sheet{z-index:7;overflow:hidden;overflow-y:auto;max-height:calc(100dvh - 110px);border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);background:#0c1220db;border-radius:20px;width:min(760px,100vw - 120px);padding:14px 20px;animation:.22s ease-out nv-sheet-up;bottom:16px;left:50%;transform:translate(-50%);box-shadow:0 -6px 40px #00000059}@keyframes nv-sheet-up{0%{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%)}}.nv-sheet-head{align-items:center;gap:12px;display:flex}.nv-cap{letter-spacing:1.4px;text-transform:uppercase;color:var(--nv-dim);font-size:12px}.nv-num{letter-spacing:-.5px;color:#ffe3bd;font-size:30px;font-weight:700;line-height:1.05}.nv-chip{white-space:nowrap;border-radius:999px;padding:5px 12px;font-size:12.5px}.nv-chip-on{color:#ffd9a6;background:#ffc57a33;border:1px solid #ffc57a80}.nv-chip-off{color:var(--nv-dim);background:#ffffff12;border:1px solid #ffffff1f}.nv-x{width:44px;height:44px;color:var(--nv-dim);cursor:pointer;touch-action:manipulation;background:#ffffff14;border:none;border-radius:50%;flex:none;margin-left:auto;font-size:24px;line-height:1}.nv-x:active{background:#ffc57a40}.nv-rows{border-top:1px solid var(--nv-line);grid-template-columns:repeat(5,1fr);gap:10px 16px;margin-top:10px;padding-top:10px;display:grid}.nv-row{flex-direction:column;gap:2px;min-width:0;display:flex}.nv-row .k{color:var(--nv-dim);font-size:12px;line-height:1.25}.nv-row .v{color:var(--nv-ink);font-size:16px;line-height:1.25}.nv-foot{color:#e9eef973;margin-top:8px;font-size:11px}.nv-zoom{z-index:8;background:var(--nv-glass);border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:999px;flex-direction:column;align-items:center;gap:6px;padding:10px 8px;transition:bottom .2s ease-out;display:flex;bottom:20px;right:16px;box-shadow:0 12px 40px #00000047}.nv-zoom-cap{color:var(--nv-dim);-webkit-user-select:none;user-select:none;font-size:15px;line-height:1}.nv-zoom-track{touch-action:none;cursor:pointer;outline:none;width:48px;height:180px;position:relative}.nv-zoom-track:focus-visible{box-shadow:0 0 0 2px var(--nv-gold);border-radius:24px}.nv-zoom-rail{background:#ffffff29;border-radius:3px;width:6px;position:absolute;top:0;bottom:0;left:50%;transform:translate(-50%)}.nv-zoom-fill{background:#ffc57a99;border-radius:3px;width:6px;position:absolute;bottom:0;left:50%;transform:translate(-50%)}.nv-zoom-thumb{background:var(--nv-gold);pointer-events:none;border:3px solid #0c1220b3;border-radius:50%;width:40px;height:40px;position:absolute;left:50%;transform:translate(-50%,50%);box-shadow:0 4px 14px #00000073}.nv-hint{width:min(340px,100vw - 20px);color:#e9eef9;border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:#0a101ed0;border-radius:16px;padding:12px 14px;font-size:13px;line-height:1.4;top:66px;left:50%;transform:translate(-50%);box-shadow:0 10px 30px #00000047}.nv-hint-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600;color:#ffe3bd;margin-bottom:6px}.nv-hint-x{width:26px;height:26px;border-radius:50%;border:none;background:#ffffff14;color:var(--nv-dim);font-size:16px;line-height:1;cursor:pointer}.nv-hint-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}.nv-hint-list li{position:relative;padding-left:14px}.nv-hint-list li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--nv-gold)}.nv-hint-list b{color:#ffe3bd;font-weight:600}@media (width<=1100px){.nv-rows{grid-template-columns:repeat(3,1fr)}}@media (width<=420px){
+  .nv-topleft{gap:4px}
+  .nv-topleft .nv-sale{padding:10px 11px}
+}
+@media (width<=430px){
+  .nv-sale-t{display:none}
+}
+@media (width<=760px){.nv-sale{padding:10px 14px;font-size:14px;top:10px}.nv-list{width:calc(100vw - 20px);top:56px}.nv-listhead{padding:10px 14px 4px}.nv-items{max-height:42vh}.nv-sheet{width:auto;padding:8px 14px calc(10px + env(safe-area-inset-bottom,0px));border-bottom:none;border-radius:20px 20px 0 0;animation:.22s ease-out nv-sheet-up-m;bottom:0;left:0;right:0;transform:none}@keyframes nv-sheet-up-m{0%{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}.nv-sheet-head{gap:8px}.nv-num{font-size:24px}.nv-cap{display:none}.nv-x{width:40px;height:40px;font-size:22px}.nv-rows{grid-template-columns:repeat(2,1fr);gap:6px 14px;margin-top:6px;padding-top:8px}.nv-row .k{font-size:11.5px}.nv-row .v{font-size:15px}.nv-foot{display:none}.nv-zoom{padding:8px 5px;right:8px}.nv-zoom-track{width:46px;height:150px}}@media (height<=480px){.nv-sheet{padding-top:6px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}.nv-num{font-size:20px}.nv-x{width:34px;height:34px;font-size:20px}.nv-rows{grid-template-columns:repeat(3,1fr);gap:4px 14px;margin-top:4px;padding-top:6px}.nv-row .k{font-size:10.5px}.nv-row .v{font-size:13.5px}.nv-foot{display:none}.nv-zoom-track{height:110px}}.nv-vignette{z-index:2;pointer-events:none;background:radial-gradient(120% 92% at 50% 44%,#03071000 58%,#03071047 100%),linear-gradient(#080e1e1f 0%,#080e1e00 14% 86%,#0509142e 100%);position:fixed;inset:0}
+.nv-grain{z-index:3;position:fixed;inset:0;pointer-events:none;opacity:.06;mix-blend-mode:overlay;background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAANp0lEQVR42n2bK5akWhOFozOvQCKRSCQSiWyZQ2jZsofAEGoIPRQkEolEIpG4/kWu79wvo7l/rVWrqrKAc048dux48O3r6+vPvu9xnmeM4xjrukbbtlHXdURE+Xtd16jrOuq6Ln+3bRvcGxHR9325jt/P8yz3cN2+78HXOI4xz/Nff/vzcRwjIj7uZ23v1c+p67pcz/3ste/7sq/n9+/fJza073sMwxDLskRd17EsS3RdFxERTdPEeZ5xHEc50HVdUdd1+Wzf9+j7vizENed5RlVV5WdExDAM5XlVVUVVVdF1XRzHEed5xnme0TRNORzPYa2maaJpmjiOowi9aZqoqqoIu2maci/KaJom1nWNpmliWZZ4Nk0zjeNYNsei+76XTSOA4zhiGIaoqqpYwHEc0fd9OcC2bWUj27b9dbC6rqOqqiKk67qiqqry+XEc5bOu62Jd1+i6LpZlKevwve977Pv+oW0EZoFs21buxXKO44i2bePbNE1/bDLWJA/lC63O8xxt2358jnv4M777vv/rOVzLM22imDWugKln82ff7H1d14iIcv95nrHve3EnXJN97fsez3EcJz64rivato2maWLf96L1pmmKZpdlKSaG9rlv27ZiFbjJvu/FApC6tW08YD0fbFmWIrBt28r/EQaWwNcwDLGua1krWysCZl/PcRwnTJdNYWLcwEG3bSt+f11X8bGqqm7xwLhxXVfBh4goz7qu60Oz9lusBIGzJr58XVd0XVf2yvW4FM+OiOi6rlijgf2BH4EDNg8jd0Zzu4f9kAPaVTA9/s7uYRdx5LCZZ8TnunVdY13XIlxbHnvkb0cmrn2+Xq8pS+k4jmK2mDhWgRaQ+LZt5VoeWtd18UeABx8EkOynoLiB0mYL+B7HEdu2xTAMBeT4iWs0TRPzPBeBsA7P7Pu+CPS6rnj++PFjcjhCQ0jQGsUHuQ7TM1YgJPwRc6+qqixOmDWvyOGLiISgjfREJ9yAw3nt8zxLxCLCERFwj2EY3hZgEEEY4zgW5O26LuZ5jq7ripUAjCyAgEBZg5MBr+u6D6Dc972AVkQU6yMKAMiOLPi+Y7tdFK4REbEsy0eova6rWHZExLNt2wkzdxhiM5gmfoTZsTiaw2RNYvycYRjChOu6rti27QNLrGWvxeYx6TsyZtKEhfE/gNLnw92eP3/+nPBdtIu5YII2vX3fP/wQreLfCMGEA9/kMAiJNTOan+f5sWk0bPDlOSZUCBbtcg5CtxVQqHDbtpNDj8MWP9EM5girghus61rA0f4J5STc2TT7vi+WBb+AdmM5CAzrQtCO5wiKvXBAOAJuibWhWIT5sFSNkgYoh5AcBjPr4lqSkKw5NuhkioiBnxuA13UtyQx7dHKU10RwmckiMDRP+H2O4ziheVDbfBvzJdyBsiYe3EtcJyvDMngm92HyTpgsYJMirMFobj9G69u2lb2yFvvCBXA5IkHJBh1KTIQ4MAfhwU6J2QB+yGFYwGZvYRgjcDdbF5HH7mQBsD8OT9xHmVgluILbZix7tG1bNsxX27YlCbHPtm37kQSN4/hBV/OXM7Ps2xzI6G+3Qsu2qGzWsED24f87NTfweb2+7/9lgsuyxDiOBbWtHQCOuM/1bMLc3maeUZoUFxMnieJa/Bh3436iEVyDdVBSpr22Ytbguc4mu657p8Pm3kjHD2Jjzg9wARdA/ivtzVozeGIdHARNZ07ijVO5MvmxFTmHMS33frD6EgbxNcANfu+MjcIE0gT48GFng/D7nCnyHBdbCGGETCpTCBn8IOxxD39jFeQNaNfPNUhCnM7zjIf93lmhQwvSIqFh4/imExg+92fWjv0yr228mOf5r/qkw17OHsEnZ562PCwJ6wA/vn19ff3JoJGrNRzcGjE4GvQQSk6l2SCm7MKn3YHPba7ej9NjF05cwHVF6w4McaGIeFuAERjyweKklvnARApHDx7uQ9tHndRYGGyetVze4nffayF7/fzlsI6gEC4KejZNM0EqHGpMUx3P7dtojBTZ2ZZjO2k0G8FXEYrBzv5uQmMuQPJmN4NbQKkpovI7z2T/CPjb79+//zjOOutC+mjL2nTNHhcxPtBncD0hm7NxwVUa1yS8niOQo4evz/tnXxa0Le+R/ZsLvdnc2LBbIKDMwfEz32tTziaewdLudpcyG4DdjDHY+X5/bux4OOExB/DvGYDsT9xvrWakZ5Musrg7k5mjBY25slaOIC53zfP8AXou32c347z/uFVls7G/WSi5+2MzswCcWaIt5+EGMf6PFh1a3RvAsiys3Gpz5DCNzq7EfQ9r0CUqTMh1QYcwCyVXi7Pk+b/Xwersj3aNOw5gN7LSsEYEb0HkviJWyLkeBjpLzpK1xh0OzbndhLS1OBT5CyH6XnzZsRqB5+eb7Lh2YD5iC3VoxfzHcXy7gH3EvpnZnAHQfTkDpC3JpWmvgU/bzJ2PuDNsTVtRuX2H0J1rGG9sWQb9R/Yno7MJjx+aF/FmTY4cdqC21rZZpTds/LBScsvdinE04Br2ZZc00TrP810QgbiQmlKjo27nYqaR1w0J7jV4kj7nqhDEBXLj/7mdRcUnN2VdfHG6zrWU3t3yz+uBD6UsTvExp8MubbsMbqYHs2uaplSRXFz1ISis0sSs67qUzO/itQu2rim4lZ7TcDI/uxUdI+oRKPc5juOEVkk1ndqyEJTW9TmXwnND0+kqwnGZCiFYSFBZcw3MlRolgnX5HkHRa3D3GYvwmahJRkQ8TFqcguYqbvZTb9BV4buZAoctg22+Ht+/i+8uuvBttmc2aDZqTMghNyLeJTESDxbEvIdh+PAzTMlJi6cwcA1Pd4AT3M9aeWCB4gVWRossF2MzXrhLNM9z+Z9dyJbHT9Z7vl6vic2Q0XEoenau2XEdHRfMzEAHGLJhtMSzATMDGyYJWLlMRpbpOQbXH/PUCALl+bjX3TjPs23bCV/EX5As4AVgYCW0qfOwEhujgwNGmGZTqDRmsBbTIEQWt888YYLJc7A83wQnoB/AXu1OCPIfU1ITiTz74+/cKcrlbxcj74hSriQZY1iX/2eShLadhpvlmfRAtnLZzoWaUhBBKwjE/o9vGuUd6kyXsSSKpvZ9Axm+ymdo0FmpOQJCB0NYm+Jpngwz3njow0WRMiSVEZ0D5/CVuyuO8QYjY4JTWAMiGGIO4lDLNXAE+gRme67u8tORhudyLpThjvSz67rJxIKuKoDo5AHfcZk8t8q6ritCwxry1Jn7ggZZcw9wh/UcCWCtHoQCH9wKB8syw8Ti1nV9j8iYTHgTPlxeHAvI1VksB9ZnxmYBcK3X2bYtxnH8cBue4bU9eZI7v26YmvHhPh65ua7rbQGEJpuO++kOSR6kymNt67rGMAzFjAmjjNYQe3P9zlmdp0A9JGGfdkPWisAlTIfdnCVygFVVVb0nRKCaprkmNR46vJvJAxwdhzM1ZnP4LkTJ2aXBCkt0yu3xFzNW+zv+TXj2ABfWRD7Ttu2/RVEjeZ7XMZ11SDLA5CqwCxe51ufKrIV21wCxtbhC7aGJuzphps/87sLsvu9vDDC7AjTcV7cpESHMzkxL3e018fEkt7m7D+s+xLIsH+N4jjDuHOc0Gtd1yc6j/uyFPT5cr8vDxO4T5l6ey2a5k2PaTELimp6LoJlgWTi+xkWXXI3K/b+cCufnm3iV+QBXeYm9AJCBBx81cjNXyKYzdQV8AEkPQOWWtef6SG+xNHgDYJqr2dQGDKRYMRaVQ+Lz9XpNIKbByfN8VFRy0cKm7fcLTHtNfDzo6OzS1SQO4HyBXMVEzOZMy94hjrGeHD55Lus+X6/XBFLeTXrngqRn90yY8Ctbit/6QOMQJRcu8ryPx2CZQeC5nktiHbCCsOlowGGdHyCMbdveVNhDRh5HoXzkjNDc3BUZZ4lo0Btw/kBVmL8NdLmzTAgjVLvPZ+vhuqzlPO5nWt513bso6rycPBpNWAtOKx3TzROMD06wmPvx7LEbKyZdri1YeB6Oxmo4kKfMjBl2EQu6VIWHYZhydcXDxTQgvJgpcK7OZobneeBcy4PoZGxwNck1Ari+rcXJk+sZWLPfZvHoL8942EQy98/NjDsTNdFxmHFP0WEqT3N5BO//NUU9ouMsE0LEM3Kf0MNc+aWPuq7jkRshuaFx11L2pu4YGEWJ3BZzRwiB5sKGiyH50J5f4O/cqs9NWHeysqIjIp5930++AV9zOMnlLVyEJMrx3xjinr3Dmqc8MNVc/PCQNZHDL1C5IOIpUooenhKFl7jBC395/vr1a/JMvd8Z9LiK63H4cw5lHqVhM+d5lgSGZ7jDDOmCILnC5MFKhGIiZPBFAS6iumfhEXyGQktFyNOe1r7n7pzN+TU35wLZvJybc1g25veMPL7OewjOJAFE8wo/28Ds+oErRS6JWxEfY3J305buqxsT3NS4myy9e7HxbpjCEcMDDObwebwt5yHOPfLrNXmSlfs/xuTcOXG19q69TKeXzXky3ECVZ4PyO4CeR/RnVkZur+e5IKP63VCF31ewUA2iz67rJlNU9wExcZhiDksIxTP4+J25uE3Po/Wkv54cd03RtUAXOUiqeD701yN9mQvAGv0+c0S8BWDkz4NHLns5T88FDJeuQe78limc3a/j4vcGWt/nErdfv3O+4PcEEL7L7NB4ruO7bdv4H6cVLh5LwAEgAAAAAElFTkSuQmCC);background-size:128px 128px;background-repeat:repeat}
+
+/* ---------- КТ-13: верхняя панель (слева — «В продаже» и «В начало», справа — режимы), планировка ---------- */
+.nv-topleft{position:fixed;top:14px;left:14px;display:flex;align-items:center;gap:8px;z-index:7}
+.nv-botleft{position:fixed;left:16px;bottom:20px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;z-index:7}
+.nv-botleft .nv-legend{position:static;left:auto;bottom:auto}
+@media (width<=760px){.nv-botleft{left:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}}
+.nv-topleft .nv-sale,.nv-topleft .nv-home,.nv-topleft .nv-day{position:static;top:auto;left:auto;transform:none}
+.nv-home{background:var(--nv-glass);border:1px solid var(--nv-line);color:var(--nv-ink);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;touch-action:manipulation;border-radius:999px;align-items:center;gap:9px;padding:13px 18px;font-size:15.5px;font-weight:600;letter-spacing:.2px;transition:background .15s,border-color .15s,color .15s;display:flex;box-shadow:0 10px 30px #00000047}
+.nv-home:hover,.nv-home:active{background:var(--nv-gold-soft);color:#ffe3bd;border-color:#ffc57a80}
+.nv-modes{background:var(--nv-glass);border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:999px;padding:4px;display:flex;gap:2px;top:14px;right:14px;box-shadow:0 10px 30px #00000047}
+.nv-mode{background:transparent;border:1px solid transparent;color:var(--nv-dim);cursor:pointer;touch-action:manipulation;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600;letter-spacing:.2px;transition:background .15s,border-color .15s,color .15s}
+.nv-mode:hover{color:var(--nv-ink)}
+.nv-mode.on{background:var(--nv-gold-soft);color:#ffe3bd;border-color:#ffc57a73}
+.nv-legend{left:16px;bottom:20px;background:var(--nv-glass);border:1px solid var(--nv-line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:999px;padding:9px 14px;display:flex;gap:14px;font-size:12.5px;color:var(--nv-dim);align-items:center}
+.nv-legend-it{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.nv-legend-it .nv-dot{margin-left:0}
+.nv-stabs{display:flex;gap:6px;margin-top:10px;border-top:1px solid var(--nv-line);padding-top:10px}
+.nv-stab{flex:1;background:#ffffff0d;border:1px solid transparent;color:var(--nv-dim);cursor:pointer;border-radius:10px;padding:9px 6px;font-size:13.5px;font-weight:600;transition:background .15s,border-color .15s,color .15s}
+.nv-stab:hover{color:var(--nv-ink)}
+.nv-stab.on{background:var(--nv-gold-soft);color:#ffe3bd;border-color:#ffc57a73}
+.nv-sheet-wide{width:min(920px,100vw - 120px)}
+.nv-fp{display:flex;justify-content:center;align-items:flex-start;gap:16px;margin-top:12px}
+.nv-fp-plan{flex:none;width:min(520px,100%)}
+.nv-fp-plan svg{width:100%;height:auto;display:block}
+.nv-fp-site{flex:none;width:160px}
+.nv-fp-site svg{width:100%;height:auto;display:block}
+.nv-fp-site-plot{fill:#788fbe14;stroke:#c8d7f066;stroke-width:1.2}
+.nv-fp-site-house{fill:#ffc57a47;stroke:#ffc57a;stroke-width:1.4}
+.nv-fp-site-gar{fill:#ffc57a2e;stroke:#ffc57a;stroke-width:1.4}
+.nv-fp-site-road{stroke:#e9eef959;stroke-width:1.2}
+.nv-fp-shell{fill:#0a1120;stroke:#ffdcaa3d;stroke-width:1.4}
+.nv-fp-name{fill:#e9eef9;font-weight:600;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.nv-fp-area{fill:#ffc57a;font-weight:700;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.nv-fp-gar{fill:#ffe3bd}
+.nv-fp-note{fill:#e9eef9a8;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.nv-fp-list{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+.nv-fp-cap{letter-spacing:1.4px;text-transform:uppercase;color:var(--nv-dim);font-size:11.5px;margin-bottom:2px}
+.nv-fp-row{display:flex;justify-content:space-between;gap:12px;color:var(--nv-ink);border-bottom:1px dashed #ffdcaa1f;padding-bottom:5px}
+.nv-fp-row span:last-child{color:#ffe3bd;white-space:nowrap}
+.nv-fp-row-gar span:last-child{color:#ffc57a}
+.nv-fp-total{display:flex;justify-content:space-between;gap:12px;color:#ffe3bd;font-weight:700;margin-top:4px}
+.nv-fp-note{font-size:12px;margin-top:6px}
+@media (width<=1100px){.nv-hint{display:block}}
+@media (width<=760px){
+  .nv-topleft{top:10px;left:10px;gap:6px}
+  .nv-topleft .nv-sale{padding:10px 12px;font-size:13.5px}
+  .nv-home{padding:12px 15px;font-size:14.5px;min-height:46px;justify-content:center}
+  .nv-topleft .nv-sale,.nv-home{min-height:44px}
+  .nv-modes{top:10px;right:10px;padding:3px}
+  .nv-mode{padding:6px 11px;font-size:12.5px;min-height:44px;display:flex;align-items:center}
+  .nv-hint{top:64px;font-size:12.5px;padding:10px 12px}
+  .nv-legend{left:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px));padding:7px 12px;font-size:12px;gap:10px}
+  .nv-sheet-wide{width:auto}
+  .nv-fp{gap:8px;margin-top:4px;justify-content:center}
+  .nv-fp-plan{flex:1 1 auto;min-width:0;width:auto;max-width:min(250px,72%)}
+  .nv-fp-plan svg{width:100%;margin:0}
+  .nv-fp-site{width:88px}
+  .nv-fp-list{font-size:13px}
+}
+
+
+/* ---------- КТ-14: «В начало» внизу, плавная смена вкладки, блок «О домах» ---------- */
+.nv-botleft .nv-home{position:static;top:auto;left:auto;transform:none}
+.nv-tabstack{display:grid}
+.nv-tabstack>.nv-tabbody{grid-area:1/1;min-width:0}
+/* КТ-27: вкладка «Фото» не растягивает шторку: сетка вынесена из расчёта высоты и скроллится внутри высоты сторки */
+.nv-tabbody.nv-tab-photos{position:relative}
+.nv-tabbody.nv-tab-photos>.nv-gal{position:absolute;inset:0;margin-top:0;padding-top:10px;padding-right:4px;overflow-y:auto;overscroll-behavior:contain;align-content:start;scrollbar-width:thin;scrollbar-color:#ffc57a66 transparent}
+.nv-tabbody.off{visibility:hidden;pointer-events:none}
+.nv-tabbody.on{animation:nv-tab-in-l .3s cubic-bezier(.2,.7,.2,1) both}
+.nv-tabbody.nv-slide-r.on{animation-name:nv-tab-in-r}
+@keyframes nv-tab-in-l{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:translateX(0)}}
+@keyframes nv-tab-in-r{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:translateX(0)}}
+.nv-facts{margin-top:10px;border-top:1px solid var(--nv-line);padding-top:8px;font-size:13px}
+.nv-facts-sum{background:none;border:0;margin:0;padding:0;width:100%;text-align:left;font:inherit;cursor:pointer;color:#ffe3bd;font-weight:600;letter-spacing:.3px;display:flex;align-items:center;gap:8px;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.nv-facts-sum::before{content:'\25B8';display:inline-block;transition:transform .28s cubic-bezier(.2,.7,.2,1);color:var(--nv-gold)}
+.nv-facts.open .nv-facts-sum::before{transform:rotate(90deg)}
+.nv-facts-body{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .32s cubic-bezier(.2,.7,.2,1),opacity .22s ease}
+.nv-facts.open .nv-facts-body{grid-template-rows:1fr;opacity:1}
+.nv-facts-inner{overflow:hidden;min-height:0}
+.nv-fact-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.nv-fact-card{background:#ffffff0a;border:1px solid var(--nv-line);border-radius:12px;padding:8px 12px}
+.nv-fact-t{font-size:11.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--nv-dim)}
+.nv-fact-price{font-size:17px;font-weight:700;color:#ffe3bd;margin-top:2px}
+.nv-fact-sub{font-size:12px;color:var(--nv-dim);margin-top:2px}
+.nv-fact-cons{margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.nv-fact-row{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;border-bottom:1px dashed #ffdcaa1f;padding:3px 0}
+.nv-fact-row span:first-child{color:var(--nv-dim);white-space:nowrap}
+.nv-fact-row span:last-child{color:var(--nv-ink);text-align:right}
+@media (width<=760px){
+  .nv-fact-cards{grid-template-columns:1fr}
+  .nv-fact-cons{grid-template-columns:1fr}
+  .nv-facts-sum{min-height:44px}
+}
+
+
+/* ---------- КТ-15: кнопка «Дома в продаже» (список), «Домой» над шторкой ---------- */
+.nv-sale-ico{flex:none;opacity:.85}
+.nv-sale-caret{flex:none;opacity:.65;transition:transform .15s}
+.nv-sale-caret.up{transform:rotate(180deg)}
+.nv-botleft{z-index:9}
+@media (width<=1120px){.nv-botleft.has-sheet{bottom:calc(24px + var(--nv-sheet-h,0px))}}
+@media (width<=760px){.nv-botleft.has-sheet{bottom:calc(14px + var(--nv-sheet-h,0px) + env(safe-area-inset-bottom,0px) + 8px)}}
+
+/* ---------- КТ-16: переключатель «Вечер / День», подсказки, дневной CSS-слой ---------- */
+.nv-day{background:var(--nv-glass);border:1px solid var(--nv-line);color:var(--nv-ink);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;touch-action:manipulation;border-radius:999px;align-items:center;gap:6px;padding:9px 14px;font-size:13.5px;font-weight:600;display:flex;transition:background .15s,border-color .15s,color .15s}
+.nv-day svg{flex:none}
+.nv-day.on{background:#ffe2b042;color:#ffe3bd;border-color:#ffc57a8c}
+.nv-day:active{background:#ffffff29}
+@media (width<=760px){.nv-day{padding:9px 12px;font-size:13px;min-height:44px}}
+@media (width<=370px){.nv-day{padding:9px 10px}.nv-day span{display:none}}
+body.nv-daymode .nv-vignette{background:radial-gradient(120% 92% at 50% 44%,#0a1a2e00 62%,#0a1a2e33 100%),linear-gradient(#ffffff14 0%,#ffffff00 16% 84%,#0a1a2e1f 100%)}
+body.nv-daymode .nv-grain{opacity:.035}
+body.nv-daymode .nv-sheet{background:#0c1220e0}
+@media (width<=340px){.nv-fp-site{width:64px}}
+
+/* ---------- КТ-19: ?debug — фиксированная камера, сцена без анимации ---------- */
+html.nv-debug *,html.nv-debug *::before,html.nv-debug *::after{animation:none!important;transition:none!important}
+
+/* ---------- КТ-21: текст для скринридеров и поисковиков (h1, nav) — визуально скрыт ---------- */
+.nv-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+main{height:100%}
+
+/* ---------- КТ-21: <noscript> — сообщение, если JavaScript выключен ---------- */
+.nv-noscript{position:fixed;inset:0;z-index:100;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:24px;color:#e9eef9;background:#0c1626;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.nv-noscript b{font-size:20px;line-height:1.25;color:#ffe3bd}
+.nv-noscript p{margin:0;color:#e9eef9a8}
+
+/* ---------- КТ-21: prefers-reduced-motion — CSS-анимации и переходы интерфейса выключены ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+}
+
+/* ---------- КТ-22: десктоп — панель участка слева (дом кадрируется справа), «Домой» вправо; nav-обёртка без влияния на вёрстку ---------- */
+.nv-nav{display:contents}
+@media (width>760px){
+  /* панель участка прижата к левому краю; анимация появления — без translate(-50%) */
+  .nv-sheet{left:16px;right:auto;transform:none;width:min(380px,calc(100vw - 32px));bottom:16px;max-height:calc(100dvh - 32px);animation:.22s ease-out nv-sheet-up-l}
+  @keyframes nv-sheet-up-l{0%{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+  /* «Домой» при открытой панели — справа, чтобы не оказался под ней; .nv-zoom не трогаем */
+  .nv-botleft.has-sheet{left:auto;right:16px}
+}
+
+/* ---------- КТ-23: контакты в «Информации», подпись «План участка», вкладка «Фото» (галерея + лайтбокс) ---------- */
+.nv-contacts{margin-top:10px;border-top:1px solid var(--nv-line);padding-top:8px}
+.nv-contacts-t{font-size:11.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--nv-dim)}
+.nv-contacts-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.nv-contacts a{box-sizing:border-box;display:inline-flex;align-items:center;min-height:40px;padding:7px 12px;border:1px solid var(--nv-line);border-radius:10px;background:#ffffff0d;color:#ffe3bd;font-size:15px;font-weight:600;letter-spacing:.2px;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}
+.nv-contacts a:hover{background:#ffc57a1a;border-color:#ffc57a80}
+.nv-contacts a:active{background:#ffc57a33}
+@media (width<=760px){.nv-contacts a{min-height:44px}}
+.nv-fp-site-cap{font-size:11px;line-height:1.2;letter-spacing:.5px;color:var(--nv-dim);text-align:center;margin-bottom:4px}
+@media (width<=340px){.nv-fp-site-cap{font-size:8.5px;letter-spacing:0}}
+/* десктоп: панель 380 px — план и «План участка» рядом помещаются так же, как на телефоне (без обрезки) */
+@media (width>760px){
+  .nv-fp{gap:8px}
+  .nv-fp-plan{flex:1 1 auto;min-width:0;width:auto;max-width:min(250px,72%)}
+  .nv-fp-site{width:88px}
+}
+.nv-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:10px}
+.nv-gal-it{display:block;padding:0;border:1px solid var(--nv-line);border-radius:12px;overflow:hidden;background:#ffffff0a;cursor:pointer;aspect-ratio:4/3;transition:border-color .15s}
+.nv-gal-it:hover{border-color:#ffc57a80}
+.nv-gal-it img{display:block;width:100%;height:100%;object-fit:cover}
+.nv-gal-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;margin-top:10px;padding:18px 12px;border:1px dashed var(--nv-line);border-radius:12px;color:var(--nv-dim);text-align:center;font-size:12.5px}
+.nv-gal-empty b{color:#ffe3bd;font-size:14px;font-weight:600}
+.nv-gal-empty svg{opacity:.55;margin-bottom:2px}
+.nv-lb{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px;background:#060b14e6;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.nv-lb-img{display:block;max-width:min(1100px,100%);max-height:calc(100dvh - 120px);border-radius:14px;box-shadow:0 20px 60px #000000a6;object-fit:contain}
+.nv-lb-x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:none;border-radius:50%;background:#ffffff14;color:var(--nv-ink);font-size:26px;line-height:1;cursor:pointer}
+.nv-lb-x:hover,.nv-lb-nav:hover{background:#ffffff26}
+.nv-lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:none;border-radius:50%;background:#ffffff14;color:var(--nv-ink);font-size:24px;line-height:1;cursor:pointer}
+.nv-lb-prev{left:12px}
+.nv-lb-next{right:12px}
+.nv-lb-cap{position:absolute;left:0;right:0;bottom:14px;text-align:center;color:var(--nv-dim);font-size:12.5px;pointer-events:none}
+
+/* КТ-25: скидка прямо в строке «Цена» — зачёркнутая полная цена над ценой со скидкой */
+.nv-row .v s.nv-old{display:block;font-size:.78em;line-height:1.2;color:var(--nv-dim);opacity:.7;font-weight:400}
+.nv-row .v .nv-new{color:#ffd9a6;font-weight:700}
+/* КТ-24: копирование номера — видимое подтверждение */
+.nv-contacts a.copied{background:#ffc57a2e;border-color:#ffc57a99;color:#ffe3bd}
+.nv-contacts-hint{margin-top:6px;font-size:11px;line-height:1.2;color:#e9eef973}
+@media (max-width:640px){.nv-contacts-hint{font-size:10.5px}}

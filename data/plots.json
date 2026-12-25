@@ -1,0 +1,1099 @@
+{
+  "meta": {
+    "version": "0.6",
+    "updated": "2026-12-25",
+    "status": "Этап 3 — расстановка домов (КТ-3). Технические данные, которых нет, — «уточняется».",
+    "street": "ул. Нарядная",
+    "city": "уточняется",
+    "coords": "уточняется",
+    "note": "Единственный источник правды по участкам. Пустые/неизвестные поля — «уточняется», на сайт выводятся именно так.",
+    "confirmed": {
+      "numbering": "от ул. Советской к тупику, №1 — ближайший к Советской",
+      "side": "правая сторона при движении от Советской (СВ-сторона улицы)",
+      "otherHouses": "дома других людей: убрать или сделать почти незаметными",
+      "orientation": "крыльцо и гараж — на фасадную (уличную) сторону",
+      "sovetskaya": "дорога 71Н-1756 = ул. Советская",
+      "realism": "реалистично, но не на 100% — ламповая, приятная атмосфера; габариты домов можно слегка менять ради вида",
+      "vibePhotos": "ретро-комната и игровой зал — референсы атмосферы/вайба, не объекта"
+    },
+    "cadastral": {
+      "source": "reference/cadastral_map.jpg",
+      "note": "На кадастровом фрагменте справа от Нарядной видны участки 6,8,10,...,26 (11 шт.). Берём 6..24 как наши №1..10; 26 — чужой у тупика. Слева — нечётные (1..23) — чужие.",
+      "map": {
+        "1": 6,
+        "2": 8,
+        "3": 10,
+        "4": 12,
+        "5": 14,
+        "6": 16,
+        "7": 18,
+        "8": 20,
+        "9": 22,
+        "10": 24
+      },
+      "otherRight": [
+        26
+      ]
+    },
+    "contacts": "уточняется",
+    "houseFactsNote": "КТ-14: цены и площади домов — от заказчика (с гаражом 8 990 000 ₽ / 110 + 30 = 140 м²; без гаража 7 990 000 ₽ / 110 м²); конструктив от заказчика."
+  },
+  "houseTypes": {
+    "with_garage": {
+      "name": "Дом с гаражом",
+      "floors": 1,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "areas": {
+        "bedroom_1": 23.62,
+        "bedroom_2": 13,
+        "bedroom_3": 13.57,
+        "kitchen_living": 48.48,
+        "corridor": 8.6,
+        "bath_1": 5.13,
+        "bath_2": 5.45,
+        "tambour": 6.63,
+        "garage": 34,
+        "hall": null
+      },
+      "livingArea": 50.19,
+      "totalLabeled": 158.48,
+      "totalNote": "Сумма подписанных помещений плана. Холл на плане без площади. Требует подтверждения.",
+      "footprint_m_est": {
+        "width": 13.8,
+        "depth_body": 9.7,
+        "depth_total": 15.3,
+        "scale_px_per_m": 70.8,
+        "note": "Оценка по масштабу плана (калибровка по спальне 23.62 м²). Требует уточнения."
+      },
+      "look": {
+        "walls": "облицовочный кирпич: песочный/бежевый + тёмно-серые вставки (углы, простенки, пояса)",
+        "plinth": "тёмный камень (рваный камень), h≈0.4–0.5 м",
+        "roof": "вальмовая (4 ската), металлочерепица серо-коричневая, широкие свесы ~0.7–1.0 м, белая подшивка, снег",
+        "garage": "пристроен спереди слева, секционные ворота тёмно-серые (~2.7 м), 2 фасадных светильника по бокам ворот, 2 металлические трубы на кровле",
+        "entrance": "угол дома, утопленное крыльцо под свесом кровли, 1 кирпичная колонна, тёмная металлическая дверь",
+        "windows": "ПВХ белые: большое 3-секционное в кухне-гостиной, малые окна спален и санузлов",
+        "fence": "профлист тёмно-серый, h≈2 м"
+      },
+      "photos": [
+        "reference/house_A_with_garage_34.jpg",
+        "reference/house_A_with_garage_garage_front.jpg",
+        "reference/closeup_porch.jpg",
+        "reference/closeup_window.jpg",
+        "reference/floorplan_with_garage.jpg"
+      ],
+      "facts": {
+        "price_rub": 8990000,
+        "houseArea_m2": 110,
+        "garageArea_m2": 30,
+        "totalArea_m2": 140,
+        "construct": {
+          "foundation": "ленточный на буронабивных сваях",
+          "walls": "керамзитоблок",
+          "insulation": "утеплитель",
+          "facade": "облицовочный кирпич",
+          "roof": "металлочерепица"
+        }
+      }
+    },
+    "without_garage": {
+      "name": "Дом без гаража",
+      "floors": 1,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "areas": {
+        "bedroom_1": 23.62,
+        "bedroom_2": 13,
+        "bedroom_3": 13.57,
+        "kitchen_living": 48.48,
+        "corridor": 8.6,
+        "bath_1": 5.13,
+        "bath_2": 5.45,
+        "tambour": 6.63,
+        "garage": 0,
+        "hall": null
+      },
+      "livingArea": 50.19,
+      "totalLabeled": 124.48,
+      "totalNote": "Тот же дом без гаражного крыла (158.48 − 34.0). Требует подтверждения, что планировка идентична.",
+      "footprint_m_est": {
+        "width": 13.8,
+        "depth_body": 9.7,
+        "depth_total": 9.7,
+        "note": "Оценка по масштабу плана. Требует уточнения."
+      },
+      "look": {
+        "walls": "тот же кирпич: песочный + тёмно-серые вставки",
+        "plinth": "тёмный камень",
+        "roof": "вальмовая, металлочерепица, белая подшивка, снег",
+        "entrance": "угол дома, утопленное крыльцо под свесом, 1 кирпичная колонна, тёмная дверь",
+        "windows": "ПВХ белые: большое 3-секционное в кухне-гостиной, малые окна спален и санузлов",
+        "fence": "профлист тёмно-серый, h≈2 м"
+      },
+      "photos": [
+        "reference/house_B_no_garage_34.jpg",
+        "reference/house_B_no_garage_front.jpg",
+        "reference/closeup_porch.jpg",
+        "reference/closeup_window.jpg"
+      ],
+      "facts": {
+        "price_rub": 7990000,
+        "houseArea_m2": 110,
+        "garageArea_m2": 0,
+        "totalArea_m2": 110,
+        "construct": {
+          "foundation": "ленточный на буронабивных сваях",
+          "walls": "керамзитоблок",
+          "insulation": "утеплитель",
+          "facade": "облицовочный кирпич",
+          "roof": "металлочерепица"
+        }
+      }
+    }
+  },
+  "plots": [
+    {
+      "id": 1,
+      "number": 1,
+      "houseType": "with_garage",
+      "status": "available",
+      "price": 8990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 1,
+        "x_center_m": 49.8,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 6
+      },
+      "photos": [
+        {
+          "src": "photos/with-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/with-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы — гараж"
+        },
+        {
+          "src": "photos/with-garage/02-facade-side.jpg",
+          "thumb": "photos/thumbs/with-garage/02-facade-side.jpg",
+          "caption": "Фасад с другой стороны — гараж и крыльцо"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "уточняется",
+      "plotArea_sotka": 9.14,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "houseType": "with_garage",
+      "status": "sold",
+      "price": 8990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 2,
+        "x_center_m": 69.2,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 8
+      },
+      "photos": [
+        {
+          "src": "photos/with-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/with-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы — гараж"
+        },
+        {
+          "src": "photos/with-garage/02-facade-side.jpg",
+          "thumb": "photos/thumbs/with-garage/02-facade-side.jpg",
+          "caption": "Фасад с другой стороны — гараж и крыльцо"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "houseType": "without_garage",
+      "status": "sold",
+      "price": 7990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 3,
+        "x_center_m": 88.8,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 10
+      },
+      "photos": [
+        {
+          "src": "photos/without-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/without-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы"
+        },
+        {
+          "src": "photos/without-garage/02-facade-window.jpg",
+          "thumb": "photos/thumbs/without-garage/02-facade-window.jpg",
+          "caption": "Фасад — окно и крыльцо"
+        },
+        {
+          "src": "photos/without-garage/03-side.jpg",
+          "thumb": "photos/thumbs/without-garage/03-side.jpg",
+          "caption": "Боковая сторона дома"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "houseType": "with_garage",
+      "status": "sold",
+      "price": 8990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 4,
+        "x_center_m": 108.2,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 12
+      },
+      "photos": [
+        {
+          "src": "photos/with-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/with-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы — гараж"
+        },
+        {
+          "src": "photos/with-garage/02-facade-side.jpg",
+          "thumb": "photos/thumbs/with-garage/02-facade-side.jpg",
+          "caption": "Фасад с другой стороны — гараж и крыльцо"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "houseType": "without_garage",
+      "status": "sold",
+      "price": 7990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 5,
+        "x_center_m": 127.8,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 14
+      },
+      "photos": [
+        {
+          "src": "photos/without-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/without-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы"
+        },
+        {
+          "src": "photos/without-garage/02-facade-window.jpg",
+          "thumb": "photos/thumbs/without-garage/02-facade-window.jpg",
+          "caption": "Фасад — окно и крыльцо"
+        },
+        {
+          "src": "photos/without-garage/03-side.jpg",
+          "thumb": "photos/thumbs/without-garage/03-side.jpg",
+          "caption": "Боковая сторона дома"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "houseType": "with_garage",
+      "status": "sold",
+      "price": 8990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 6,
+        "x_center_m": 147.2,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 16
+      },
+      "photos": [
+        {
+          "src": "photos/with-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/with-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы — гараж"
+        },
+        {
+          "src": "photos/with-garage/02-facade-side.jpg",
+          "thumb": "photos/thumbs/with-garage/02-facade-side.jpg",
+          "caption": "Фасад с другой стороны — гараж и крыльцо"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "houseType": "without_garage",
+      "status": "available",
+      "price": 7990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 7,
+        "x_center_m": 166.8,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 18
+      },
+      "photos": [
+        {
+          "src": "photos/without-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/without-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы"
+        },
+        {
+          "src": "photos/without-garage/02-facade-window.jpg",
+          "thumb": "photos/thumbs/without-garage/02-facade-window.jpg",
+          "caption": "Фасад — окно и крыльцо"
+        },
+        {
+          "src": "photos/without-garage/03-side.jpg",
+          "thumb": "photos/thumbs/without-garage/03-side.jpg",
+          "caption": "Боковая сторона дома"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "уточняется",
+      "plotArea_sotka": 8.63,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "houseType": "without_garage",
+      "status": "sold",
+      "price": 7990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 8,
+        "x_center_m": 186.2,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 20
+      },
+      "photos": [
+        {
+          "src": "photos/without-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/without-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы"
+        },
+        {
+          "src": "photos/without-garage/02-facade-window.jpg",
+          "thumb": "photos/thumbs/without-garage/02-facade-window.jpg",
+          "caption": "Фасад — окно и крыльцо"
+        },
+        {
+          "src": "photos/without-garage/03-side.jpg",
+          "thumb": "photos/thumbs/without-garage/03-side.jpg",
+          "caption": "Боковая сторона дома"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "houseType": "without_garage",
+      "status": "available",
+      "price": 7990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 9,
+        "x_center_m": 205.8,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 22
+      },
+      "photos": [
+        {
+          "src": "photos/without-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/without-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы"
+        },
+        {
+          "src": "photos/without-garage/02-facade-window.jpg",
+          "thumb": "photos/thumbs/without-garage/02-facade-window.jpg",
+          "caption": "Фасад — окно и крыльцо"
+        },
+        {
+          "src": "photos/without-garage/03-side.jpg",
+          "thumb": "photos/thumbs/without-garage/03-side.jpg",
+          "caption": "Боковая сторона дома"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "уточняется",
+      "plotArea_sotka": 8.53,
+      "houseArea_m2": 110
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "houseType": "with_garage",
+      "status": "sold",
+      "price": 8990000,
+      "priceNote": "по типу дома",
+      "plotArea_sotka_placeholder": 8,
+      "layout": {
+        "side": "right",
+        "order": 10,
+        "x_center_m": 225.2,
+        "z_center_m": 23.5,
+        "width_m": 19.5,
+        "depth_m": 41,
+        "rotation_deg": 0,
+        "facing": "street",
+        "cadastral": 24
+      },
+      "photos": [
+        {
+          "src": "photos/with-garage/01-facade.jpg",
+          "thumb": "photos/thumbs/with-garage/01-facade.jpg",
+          "caption": "Фасад со стороны улицы — гараж"
+        },
+        {
+          "src": "photos/with-garage/02-facade-side.jpg",
+          "thumb": "photos/thumbs/with-garage/02-facade-side.jpg",
+          "caption": "Фасад с другой стороны — гараж и крыльцо"
+        },
+        {
+          "src": "photos/common/01-porch.jpg",
+          "thumb": "photos/thumbs/common/01-porch.jpg",
+          "caption": "Крыльцо и входная дверь"
+        },
+        {
+          "src": "photos/common/02-street.jpg",
+          "thumb": "photos/thumbs/common/02-street.jpg",
+          "caption": "Улица Нарыдная — вид вдоль домов"
+        },
+        {
+          "src": "photos/common/03-street.jpg",
+          "thumb": "photos/thumbs/common/03-street.jpg",
+          "caption": "Улица Нарыдная — дома и заборы"
+        },
+        {
+          "src": "photos/common/04-window-view.jpg",
+          "thumb": "photos/thumbs/common/04-window-view.jpg",
+          "caption": "Вид из окна на участок"
+        },
+        {
+          "src": "photos/interior/01-room.jpg",
+          "thumb": "photos/thumbs/interior/01-room.jpg",
+          "caption": "Комната с двумя окнами"
+        },
+        {
+          "src": "photos/interior/02-room.jpg",
+          "thumb": "photos/thumbs/interior/02-room.jpg",
+          "caption": "Комната с окном"
+        },
+        {
+          "src": "photos/interior/03-hall.jpg",
+          "thumb": "photos/thumbs/interior/03-hall.jpg",
+          "caption": "Холл и проходы в комнаты"
+        },
+        {
+          "src": "photos/interior/04-utility.jpg",
+          "thumb": "photos/thumbs/interior/04-utility.jpg",
+          "caption": "Котельная: котёл и тёплый пол"
+        },
+        {
+          "src": "photos/interior/05-utility.jpg",
+          "thumb": "photos/thumbs/interior/05-utility.jpg",
+          "caption": "Котельная: котёл, счётчик и бойлер"
+        },
+        {
+          "src": "photos/interior/06-room-raw.jpg",
+          "thumb": "photos/thumbs/interior/06-room-raw.jpg",
+          "caption": "Помещение в черновой отделке"
+        }
+      ],
+      "notes": "ПРОДАН.",
+      "plotArea_sotka": 8,
+      "houseArea_m2": 110
+    }
+  ],
+  "layout": {
+    "units": "метры",
+    "origin": "пересечение оси ул. Нарядной с осью ул. Советской",
+    "axis": "+X — вдоль Нарядной от Советской к тупику; +Z — вправо от движения (сторона участков)",
+    "roadHalfWidth": 3,
+    "bufferX_m": 40,
+    "bufferNote": "КТ-10c: между ул. Советской (её правый край x=-5) и первым участком — свободная полоса с соснами шириной 40 м (в реальности Советская дальше от домов, чем было в модели); участки, тупик, задний проезд и дома-силуэты сдвинуты на +bufferX_m, Советская осталась на месте",
+    "streetLength_m": 246.5,
+    "plotWidth_m": 19.5,
+    "plotDepth_m": 41,
+    "plotFrontZ_m": 3,
+    "houseFrontZ_m": 12,
+    "houseWidth_m": 13.5,
+    "houseDepth_m": 10.7,
+    "garageWing": {
+      "width_m": 4,
+      "depth_m": 9,
+      "frontZ_m": 13.7,
+      "note": "КТ-3 v5: гаражное крыло 4.00×9.00 м (во всю глубину дома: от z=1.7 до задней стены z=10.7) у левого края фасада (лево для зрителя = +X), ОТОДВИНУТО назад на 1.7 м от основного фасада — фасад гаража в одной плоскости с дверью (frontZ 13.7 = houseFront 12.0 + 1.7); крыло ниже жилой части; ворота 3.20×2.20 м; входная ниша — вырез 2.1×1.7 м в переднем левом углу жилой части",
+      "recess_m": 1.7
+    },
+    "scaleNote": "Кадастр: участок ≈ 51×110 px = 800 м² → 19.5×41 м (отношение 2.16). Шаг подписей ~55 px.",
+    "extraHouses": {
+      "rightSide": [],
+      "leftSide": [
+        {
+          "x": 50,
+          "z": -44
+        },
+        {
+          "x": 110,
+          "z": -44
+        },
+        {
+          "x": 170,
+          "z": -44
+        },
+        {
+          "x": 230,
+          "z": -44
+        }
+      ],
+      "note": "дома других людей — приглушённые силуэты в тумане (решение заказчика); у тупика (кад. 26) чужой дом пока не добавляем — снят; левый ряд обрезан по концу улицы; КТ-10c: дом-силуэты сдвинуты на bufferX_m вместе с улицей"
+    },
+    "plotArea_m2": 799.5,
+    "plotArea_sotka": 8,
+    "houseWidthByType_m": {
+      "with_garage": 13.5,
+      "without_garage": 9.5
+    },
+    "houseDepthByType_m": {
+      "with_garage": 10.7,
+      "without_garage": 10.7
+    },
+    "specSource": "docs/kt3_v3_spec_from_gpt.md",
+    "deadEnd": {
+      "centerX_m": 240.5,
+      "radius_m": 6,
+      "note": "разворотный круг (радиус 6.0) вплотную за 10-м участком (его край x=234.95): круг начинается с x≈235.0 и заканчивается на x=246.5 = streetLength_m. КТ-10c: сдвинут вместе с участками на bufferX_m"
+    },
+    "sovetskaya": {
+      "width_m": 14,
+      "length_m": 160,
+      "rightEdgeX_m": -5,
+      "note": "прямая дорога вдоль Z; стык с Нарядной — по x=-5 без наложения (Нарядная начинается от x=-5)"
+    },
+    "modelsNote": "оба типа — один и тот же объём HouseA (жилая часть 9.5×10.7, ниша, колонна, дверь, окно, вальмовая кровля); «с гаражом» = + гаражное крыло 4.0×9.0 слева (итого фасад 13.5); «без гаража» = без крыла (фасад 9.5, слева обычный свес 0.6)"
+  }
+}
